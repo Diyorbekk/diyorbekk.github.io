@@ -1,9 +1,9 @@
 {
-  "versiya": "0.2.54",
-  "manzil": "https://github.com/Diyorbekk/diyorbekk.github.io/releases/download/kitobchi-v0.2.54/Kitobchi-0.2.54-setup.exe",
-  "sahifa": "https://github.com/Diyorbekk/diyorbekk.github.io/releases/tag/kitobchi-v0.2.54",
+  "versiya": "0.2.55",
+  "manzil": "https://github.com/Diyorbekk/diyorbekk.github.io/releases/download/kitobchi-v0.2.55/Kitobchi-0.2.55-setup.exe",
+  "sahifa": "https://github.com/Diyorbekk/diyorbekk.github.io/releases/tag/kitobchi-v0.2.55",
   "izoh": "",
-  "sha256": "69ae4b64cb5365a0df6b1d9c641e89e4c4cdb54bcc23c79945b665d1886738fd",
-  "hajm": 127324452,
-  "sana": "2026-12-11T14:37:25+00:00"
+  "sha256": "d9745bf26f7adf748804d3105b5e311032e964b62e58297978a38fcced218630",
+  "hajm": 127322029,
+  "sana": "2026-12-11T14:37:52+00:00"
 }
